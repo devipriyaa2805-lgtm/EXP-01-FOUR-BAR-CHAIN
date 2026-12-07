@@ -29,7 +29,7 @@
 
 ## OUTPUT:
 
-<img width="1015" height="978" alt="Output" src="https://github.com/user-attachments/assets/77fabccd-51a9-472c-8fb0-b1ee7c7dd7b9" />
+<img width="1015" height="815" alt="Output" src="https://github.com/user-attachments/assets/447e5114-78fb-4443-b1ea-869a6a528ffd" />
 
 ### Name: Devi Priya S 
 ### Register Number: 26016704
