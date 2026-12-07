@@ -25,21 +25,7 @@
 ###   3. With B as centre, BC = AD = 120mm draw an arc 
 ###   4. With D as centre, CD = 60 mm draw another arc 
 ###   5. Join BC and DC 
-
-![image](https://github.com/Sellakumar1987/Ex.-No.-1.-SIMULATION-ANALYSIS-ON-FOUR-BAR-CHAIN-MECHANISM/assets/113594316/a99fb530-e8df-49bf-9b2c-d537ff992534)
-
-###   This value of VBA is used to decide the scale for the velocity diagram 
-
-###   Let us construct the velocity diagram taking a scale: 
-###   0.3141 m/s = 60 mm (say) 
-###   1. The fixed link AD, appears as a point in the velocity diagram 
-###   2. From a, draw ab = 60mm, perpendicular to AB in configuration diagram and in the direction of velocity (downward direction) 
-###   3. From b, draw vector bc perpendicular to BC
-###   4. From (a,d), draw vector cd perpendicular to CD. This will intersect the previous vector at c.  
-###   5. First measure cd from velocity diagram  
-###   6. Now, Calculate VCd using the scale of the diagram 
-###   7. Finally, calculate ωcd from the relation v = rω 
-###   Thus, link CD revolves with ωcd = 4 rad/s (clockwise about D) 
+###   6.The Simulation is done using virtual lab.
 
 ## Output:
 
