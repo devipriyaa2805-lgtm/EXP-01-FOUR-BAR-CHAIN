@@ -21,15 +21,15 @@
 
 ## PROCEDURE:
 ###   1. Draw a horizontal line AD of length 120 mm. 
-###   2. At A, Draw a line AB of length 30 mm at an angle of 600 
-###   3. With B as centre, BC = AD = 120mm draw an arc 
-###   4. With D as centre, CD = 60 mm draw another arc 
-###   5. Join BC and DC 
-###   6.The Simulation is done using virtual lab.
+###   2. At A, Draw a line AB of length 30 mm at an angle of 600.
+###   3. With B as centre, BC = AD = 120mm draw an arc. 
+###   4. With D as centre, CD = 60 mm draw another arc.
+###   5. Join BC and DC.
+###   6.The Simulation is done using Virtual Lab.
 
-## Output:
+## OUTPUT:
 
-<img width="1021" height="982" alt="Output" src="https://github.com/user-attachments/assets/82244e4a-ceaf-44ac-b248-7c62f10b4794" />
+<img width="1015" height="978" alt="Output" src="https://github.com/user-attachments/assets/77fabccd-51a9-472c-8fb0-b1ee7c7dd7b9" />
 
 ### Name: Devi Priya S 
 ### Register Number: 26016704
